@@ -25,3 +25,8 @@
 	branch = main
 [submodule "docs"]
 	branch = main
+[submodule "microservices/billing-scheduler"]
+	path = microservices/billing-scheduler
+	url = git@github.com:pedropaulo4/algashop-billing-scheduler.git
+[submodule "microservices/billing-scheduler/"]
+	branch = main
